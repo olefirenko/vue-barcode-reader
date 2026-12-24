@@ -1,6 +1,6 @@
 {
   "name": "@teckel/vue-barcode-reader",
-  "version": "1.1.8",
+  "version": "1.1.9",
   "description": "Vue 3 Barcodes and QR Codes Scanner",
   "main": "src/index.js",
   "scripts": {
@@ -40,7 +40,7 @@
   },
   "homepage": "https://github.com/teckel12/vue-barcode-reader#readme",
   "dependencies": {
-    "@zxing/library": "^0.21.3"
+    "@zxing/library": "^0.23.0"
   },
   "devDependencies": {}
 }
